@@ -1,0 +1,129 @@
+# JU Opportunity Hub — Team Assignment
+
+**Project:** JU Opportunity Hub  
+**Technology:** HTML, CSS, and JavaScript  
+**Team size:** 6
+\---
+
+## 1\. Purpose
+
+This file shows who does what, in what order, and how the team works together.
+
+Companion files:
+
+* `task.md` — all tasks with details and "Done when" checks.
+* `git-workflow.md` — how to use Git and GitHub as a team.
+
+## 2\. Team and Responsibilities
+
+|Member|Responsibility|Tasks|Role|
+|-|-|-|-|
+|**Anuwar**|Repository, shared style, navbar, footer, sample data|AN1, AN2|Repository owner|
+|**Ayana**|Home page and About page|AY1, AY2||
+|**Abeni**|Opportunities list, search, and filter|AB1, AB2||
+|**Beza**|Details page, save feature, and Saved page|BE1, BE2||
+|**Keno**|Login and Register, login state, page protection|KE1, KE2||
+|**Biruktayit**|Submit form and Admin page|BI1, BI2||
+
+> These roles are a first proposal. The team can swap them in the first meeting. If you do, update this table and `task.md`.
+
+**Rules for responsibilities:**
+
+* Each task has **one owner**. Owners can still ask for help.
+* Work in your own page files as much as possible.
+* Ask Anuwar before changing a shared file (`style.css`, `data.js`, `layout.js`).
+* Do not work on someone else's task without telling them.
+
+## 3\. Timeline
+
+Dates are decided by the team. This is a suggested order.
+
+|Week|Focus|Finished when|
+|-|-|-|
+|**Week 1**|Agree on the plan (S1), set up the repo (AN1), and everyone makes a first commit|Everyone has cloned the repo and pushed one commit|
+|**Week 2**|Shared files (AN2), then each person builds their page|AN2 is merged first, then the pages are in review|
+|**Week 3**|Join everything together and test (S2), fix bugs|All three user flows work|
+|**Week 4**|README, final fixes, demo (S3)|Project is tagged `v1.0`|
+
+## 4\. Order of Work
+
+```text
+Agree on plan and data format (S1)
+        ↓
+Repository setup (AN1)
+        ↓
+Shared style, navbar, footer, and data (AN2)
+        ↓
+Pages built at the same time:
+  Home/About (AY) · List/search (AB) · Details/saved (BE)
+  Login (KE) · Submit/admin (BI)
+        ↓
+Join and test (S2)
+        ↓
+README and demo (S3)
+```
+
+**Who waits for whom:**
+
+|Task|Needs first|
+|-|-|
+|All pages|AN1 and AN2|
+|AY1 "Latest opportunities" section|`data.js` from AN2|
+|BE2 Save button|Login state from KE2 (build the page first, then connect)|
+|BI1 and BI2|Login state from KE2 (build the form and layout first, then connect)|
+|S2|All pages merged|
+
+While waiting, build the layout and design of your page, and connect it after the other task is merged.
+
+## 5\. Who Tests Whose Pages (S2)
+
+Everyone tests a **different person's** work, so problems are found by fresh eyes.
+
+|Tester|Tests|
+|-|-|
+|Ayana|Abeni's pages|
+|Abeni|Beza's pages|
+|Beza|Keno's pages|
+|Keno|Biruktayit's pages|
+|Biruktayit|Anuwar's pages|
+|Anuwar|Ayana's pages|
+
+Check: it works, it looks fine on a phone, there are no errors in the console (F12), and the links all open.
+
+## 6\. Working Rules
+
+1. **Agree first, then build.** The data format in `task.md` is shared by everyone.
+2. **Use pull requests.** Do not push straight to `main`.
+3. **Small and often.** Commit and push at least once a day when you are working.
+4. **Tell the team about blockers** in the group chat as soon as you notice them.
+5. **Everyone commits their own work** from their own GitHub account, because the evaluation is individual.
+6. **Keep `task.md` honest.** Do not mark unfinished work as done.
+7. **Save evidence.** Keep your pull request and commit links for your weekly report.
+
+## 7\. Weekly Update
+
+Each member posts this in the group chat once a week:
+
+```text
+Name:
+Date:
+
+Done this week:
+-
+
+Next:
+-
+
+Blockers (or None):
+-
+
+Evidence link (pull request or commit):
+-
+```
+
+You can reuse the same information in your Google Docs progress report.
+
+## 8\. Final Principle
+
+> \*\*Six people, one website: clear ownership, small pull requests, and everyone's work visible in Git.\*\*
+
